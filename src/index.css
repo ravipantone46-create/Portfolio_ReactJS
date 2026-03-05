@@ -1,0 +1,12 @@
+*
+{
+  margin: 0;
+  padding: 0;
+}
+body,html
+{
+  background-color: #022f2f;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}

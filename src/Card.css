@@ -1,0 +1,63 @@
+.card{
+  height: 400px;
+  width: 300px;
+  border-radius: 20px;
+  padding :20px;
+  margin: 20px;
+  color: white;
+  background-color: #063a35;
+
+}
+.card img {
+  height: 210px;
+  width: 200px;
+  position: relative;
+  left: 40px;
+  border-radius: 50%;
+  border: 2px solid lightblue;
+}
+.card h1{
+  margin: 5px 0;
+  text-align: center;
+}
+.card h3{
+  margin: 5px 0;
+  text-align: center;
+}
+
+/* CARD1 */
+.card1
+{
+    height: 500px;
+    width: 700px;
+    border-radius: 20px;
+    color:white;
+    background-color: #063a35;
+    padding: 20px;
+    
+}
+.card1 h1{
+    margin: 5px 0;
+    padding: 20px;
+}
+.aboutme {
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+.card1 h3 {
+    margin: 20px;
+}
+.interest
+{
+    line-height: 1.8;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    margin-left: 10px;
+}
+.card-container {
+    display: flex;
+    gap: 35px;
+    margin-top: 45px;
+    margin-left: 120px;
+}
